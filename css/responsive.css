@@ -1,0 +1,566 @@
+/* Responsive Styles */
+
+/* Para tablets y dispositivos medianos */
+@media (max-width: 992px) {
+    .about-content {
+        flex-direction: column;
+    }
+    
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2.2rem;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .form-row .form-group {
+        margin-bottom: 25px;
+    }
+    
+    .form-row .form-group:last-child {
+        margin-bottom: 0;
+    }
+    
+    .access-methods {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .becas-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .platform-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .material-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tienda-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .servicios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .noticias-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .testimonios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .nav-btn {
+        display: none;
+    }
+    
+    .mobile-class-btn {
+        display: block;
+    }
+}
+
+/* Para móviles y dispositivos pequeños */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        right: -100%;
+        width: 80%;
+        height: calc(100vh - 70px);
+        background-color: white;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 30px;
+        transition: var(--transition);
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+    }
+    
+    .nav-menu.active {
+        right: 0;
+    }
+    
+    .nav-menu li {
+        margin: 15px 0;
+        width: 100%;
+    }
+    
+    .nav-menu a {
+        font-size: 1.1rem;
+        padding: 10px 0;
+    }
+    
+    .dropdown-content {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        background-color: transparent;
+        margin-left: 20px;
+        margin-top: 10px;
+        display: none;
+    }
+    
+    .dropdown.active .dropdown-content {
+        display: block;
+    }
+    
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .hero-btns {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .course-filters {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .access-methods {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+    
+    .inscription-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .section-content {
+        padding: 30px 20px;
+    }
+    
+    .process-step {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .dates-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .becas-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .platform-info {
+        grid-template-columns: 1fr;
+    }
+    
+    .platform-features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .material-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tienda-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .evento-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .evento-fecha {
+        margin: 0 auto 20px;
+    }
+    
+    .servicios-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .noticias-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .testimonios-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .whatsapp-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .scroll-top {
+        width: 40px;
+        height: 40px;
+        bottom: 80px;
+        right: 20px;
+        font-size: 1rem;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .footer-links h3:after, 
+    .footer-contact h3:after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+    
+    .payment-steps {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .payment-steps:before {
+        display: none;
+    }
+    
+    .payment-step {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+        text-align: left;
+    }
+    
+    .step-number {
+        margin: 0;
+    }
+}
+
+/* Para móviles muy pequeños */
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    .value-item {
+        min-width: 100%;
+    }
+    
+    .course-card {
+        min-width: 100%;
+    }
+    
+    .contact-form {
+        padding: 25px 20px;
+    }
+    
+    .access-method-card {
+        padding: 30px 20px;
+    }
+    
+    .access-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 2rem;
+    }
+    
+    .access-btn {
+        min-width: 100%;
+    }
+    
+    .login-form {
+        padding: 30px 20px;
+    }
+    
+    .form-options {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .demo-placeholder {
+        padding: 40px 20px;
+    }
+    
+    .beca-card {
+        padding: 25px 20px;
+    }
+    
+    .beca-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    
+    .apply-step {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .tutorial-step {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .platform-feature {
+        padding: 25px 20px;
+    }
+    
+    .feature-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    
+    .material-category {
+        padding: 25px 20px;
+    }
+    
+    .producto-card {
+        min-width: 100%;
+    }
+    
+    .servicio-card {
+        padding: 25px 20px;
+    }
+    
+    .noticia-card {
+        min-width: 100%;
+    }
+    
+    .testimonio-card {
+        padding: 25px 20px;
+    }
+    
+    .galeria-item {
+        height: 200px;
+    }
+    
+    .faq-question {
+        padding: 15px;
+    }
+    
+    .payment-container {
+        padding: 30px 20px;
+    }
+    
+    .payment-method {
+        min-width: 100%;
+    }
+    
+    .mobile-class-btn {
+        margin-left: 10px;
+    }
+    
+    .btn-class-access-mobile {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+}
+
+/* Para dispositivos muy pequeños */
+@media (max-width: 400px) {
+    .platform-features li {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+    
+    .beca-benefits li {
+        font-size: 0.9rem;
+    }
+    
+    .apply-content h4 {
+        font-size: 1.1rem;
+    }
+    
+    .tutorial-step-content h4 {
+        font-size: 1.1rem;
+    }
+    
+    .material-category li {
+        font-size: 0.9rem;
+    }
+    
+    .evento-info h3 {
+        font-size: 1.2rem;
+    }
+    
+    .servicio-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .noticia-info h3 {
+        font-size: 1.2rem;
+    }
+    
+    .testimonio-content p {
+        font-size: 0.95rem;
+    }
+    
+    .faq-question h4 {
+        font-size: 1rem;
+    }
+}
+
+/* Para dispositivos de alta resolución */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+    
+    .hero h1 {
+        font-size: 4rem;
+    }
+    
+    .course-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .access-methods {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .becas-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .platform-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .platform-features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .material-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .tienda-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .servicios-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .noticias-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .testimonios-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .galeria-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Para impresión */
+@media print {
+    .whatsapp-btn,
+    .scroll-top,
+    .hamburger,
+    .nav-menu,
+    .hero-btns,
+    .inscription-buttons,
+    .btn-class-access,
+    .btn-class-access-mobile,
+    .access-methods,
+    .login-form-container,
+    .payment-section,
+    .social-icons,
+    .btn {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+        color: black !important;
+    }
+    
+    .container {
+        width: 100%;
+        max-width: none;
+    }
+    
+    .section {
+        padding: 40px 0;
+        page-break-inside: avoid;
+    }
+    
+    a {
+        color: #000 !important;
+        text-decoration: underline !important;
+    }
+    
+    .hero-background {
+        display: none;
+    }
+    
+    .course-img img,
+    .producto-img img,
+    .noticia-img img,
+    .galeria-item img {
+        display: none;
+    }
+    
+    .testimonio-autor img {
+        display: none;
+    }
+    
+    footer {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .footer-logo h2 {
+        background: black !important;
+        -webkit-background-clip: initial !important;
+        background-clip: initial !important;
+        color: black !important;
+    }
+}
